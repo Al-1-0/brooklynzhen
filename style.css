@@ -956,3 +956,88 @@ footer {
         letter-spacing: 3px;
     }
 }
+
+/* ===== UPDATED MUSIC SECTION ===== */
+
+#music {
+    padding: 100px 25px;
+    background: #090909;
+    color: #eee;
+}
+
+/* Consistent content width */
+
+#music .section-header,
+#music .music-container {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Section heading */
+
+#music .section-header {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+#music .section-header h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 500;
+    letter-spacing: 4px;
+    line-height: 1.2;
+    color: #eee;
+    margin: 0;
+}
+
+/* Replace original green underline */
+
+#music .section-header h2::after {
+    width: 40px;
+    height: 2px;
+    left: 0;
+    bottom: -15px;
+    background: #e99708;
+}
+
+/* Preserve existing card layout */
+
+#music .music-container {
+    gap: 30px;
+}
+
+/* Prevent player overflow on smaller screens */
+
+#music .music-player,
+#music .music-image {
+    min-width: 0;
+}
+
+#music .music-player iframe {
+    max-width: 100%;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    #music {
+        padding: 60px 25px;
+    }
+
+    #music .section-header h2 {
+        letter-spacing: 2px;
+    }
+
+    #music .music-container {
+        gap: 25px;
+    }
+
+    #music .music-player,
+    #music .music-image {
+        flex-basis: 100%;
+        width: 100%;
+    }
+}
