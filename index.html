@@ -19,6 +19,36 @@
     rel="stylesheet">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <style>
+    #contact {
+        padding: 70px 20px;
+        text-align: center;
+        background: #090909;
+    }
+
+    #contact p {
+        font-family: 'Work Sans', sans-serif;
+        font-weight: 300;
+        color: #999;
+        margin: 15px 0 30px;
+    }
+
+    #contact .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    #contact .social-links a {
+        color: #aaa;
+        font-size: 1.5rem;
+        transition: color 0.3s ease;
+    }
+
+    #contact .social-links a:hover {
+        color: #e99708;
+    }
     /* Vinyl release hero */
     #vinyl-release {
       padding: 100px 5vw 60px;
@@ -146,7 +176,7 @@
         <li><a href="#music">MUSIC</a></li>
         <li><a href="#bio">BIO</a></li>
         <li style="display: none;"><a href="#otp">OCTATRACK 2 GUIDE</a></li>
-        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="#contact">ELSEWHERE</a></li>
       </ul>
     </nav>
   </header>
@@ -669,28 +699,12 @@
     <!-- Contact Section -->
     <section id="contact" class="contact-section">
       <div class="section-header">
-        <h2>CONTACT</h2>
+        <h2>ELSEWHERE</h2>
+
+        <p>Music, transmissions and other fragments.</p>
       </div>
+
       <div class="contact-container">
-        <div class="contact-form">
-          <form name="contactMe" id="contactForm" method="POST" data-netlify="true">
-            <div class="form-group">
-              <input type="text" name="name" id="name" placeholder="Your Name" required>
-            </div>
-            <div class="form-group">
-              <input type="email" name="email" id="email" placeholder="Your Email" required>
-            </div>
-            <div class="form-group">
-              <textarea name="message" id="message" placeholder="Your Message" required></textarea>
-            </div>
-            <div class="form-group">
-              <button type="submit" class="btn">Send Message</button>
-            </div>
-          </form>
-          <div id="thanksMessage" class="thanks-message">
-            Thanks for your message!
-          </div>
-        </div>
         <div class="contact-info">
           <div class="socials">
             <a href="https://bsky.app/profile/brooklynzhen-music.bsky.social" target="_blank">
