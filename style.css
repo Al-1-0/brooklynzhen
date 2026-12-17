@@ -803,3 +803,156 @@ footer {
   #otp .otp-cover{animation:none; transform:rotate(-1deg)}
 }
 /* ===== /OTP CSS ===== */
+
+/* ===== FRAGILITY FEATURE ===== */
+
+#fragility {
+    padding: 70px 5vw;
+    background: #101010;
+    color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.fragility-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.fragility-image {
+    flex: 1 1 420px;
+    max-width: 600px;
+}
+
+.fragility-image a {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.fragility-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease,
+                opacity 0.5s ease;
+}
+
+.fragility-image a:hover img {
+    transform: scale(1.025);
+    opacity: 0.75;
+}
+
+.fragility-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    background: rgba(0,0,0,0.45);
+    color: #fff;
+    font-size: 18px;
+}
+
+.fragility-text {
+    flex: 1 1 300px;
+    max-width: 440px;
+}
+
+.fragility-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #e99708;
+}
+
+.fragility-text h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 5px;
+    line-height: 1.1;
+    margin: 15px 0 20px;
+}
+
+.fragility-text p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #ccc;
+    margin-bottom: 16px;
+}
+
+.fragility-text .fragility-credit {
+    font-size: 0.85rem;
+    opacity: 0.65;
+}
+
+.fragility-cta {
+    margin: 28px 0;
+}
+
+.fragility-cta i {
+    margin-left: 10px;
+}
+
+.fragility-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.fragility-links a {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.fragility-links a:hover {
+    color: #e99708;
+}
+
+.fragility-links i {
+    margin-right: 5px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    #fragility {
+        padding: 45px 6vw;
+    }
+
+    .fragility-container {
+        gap: 28px;
+    }
+
+    .fragility-image,
+    .fragility-text {
+        flex-basis: 100%;
+    }
+
+    .fragility-text {
+        text-align: center;
+    }
+
+    .fragility-links {
+        justify-content: center;
+    }
+
+    .fragility-text h2 {
+        letter-spacing: 3px;
+    }
+}
