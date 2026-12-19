@@ -5,19 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BROOKLYNZHEN</title>
+  <meta name="description" content="Independent electronic music and audiovisual projects from Glasgow, Scotland.">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;500;700&family=Space+Mono&display=swap"
-    rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,200;0,300;0,400;0,600;1,300&family=Playfair+Display:wght@700;900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;500;700&amp;family=Playfair+Display:wght@700;900&amp;family=Space+Mono&amp;family=Work+Sans:ital,wght@0,200;0,300;0,400;0,600;1,300&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;500;700&family=Space+Mono&family=Work+Sans:wght@200;300;400;600&display=swap"
-    rel="stylesheet">
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
   <style>
     #contact {
       padding: 70px 20px;
@@ -145,47 +139,8 @@
         text-align: center;
       }
     }
-  </style>
-</head>
 
-<body>
-  <header>
-    <div class="logo">
-      <a href="#">BROOKLYNZHEN</a>
-    </div>
-    <div class="menu-toggle">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-    <nav>
-      <ul>
-        <!-- <li><a href="#countdown">UPCOMING</a></li> -->
-        <li style="display: none;">
-          <a href="#vinyl-release">
-            <i class="fas fa-record-vinyl"></i>VINYL
-          </a>
-        </li>
-        <li>
-          <a href="https://brooklynzhen.bandcamp.com" target="_blank" aria-label="Bandcamp">
-            <i class="fab fa-bandcamp"></i>Bandcamp
-          </a>
-        </li>
-        <li>
-          <a href="fragility.html">FRAGILITY</a>
-        </li>
-        <li><a href="#music">MUSIC</a></li>
-        <li><a href="#bio">THE PROJECT</a></li>
-        <li style="display: none;"><a href="#otp">OCTATRACK 2 GUIDE</a></li>
-        <li><a href="#contact">ELSEWHERE</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <!-- ===== BROOKLYNZHEN EXPIRATION HERO ===== -->
-
-    <style>
-      #hero.bz-expiration-hero {
+    #hero.bz-expiration-hero {
         position: relative;
         display: flex;
         align-items: center;
@@ -364,288 +319,8 @@
           letter-spacing: 1px;
         }
       }
-    </style>
 
-    <section id="hero" class="bz-expiration-hero" aria-labelledby="bz-title">
-
-      <div class="bz-expiration">
-
-        <div class="bz-eclipse" aria-hidden="true"></div>
-
-        <h1 id="bz-title" class="bz-title">
-          BROOKLYNZHEN
-        </h1>
-
-        <p class="bz-exp-label">
-          A FINITE PROJECT
-        </p>
-
-        <p class="bz-date-label">
-          EXPIRATION DATE
-        </p>
-
-        <h2 class="bz-exp-date">
-          <time datetime="2030-06-01T06:28:00Z">
-            01.06.2030
-          </time>
-        </h2>
-
-        <p class="bz-exp-time">
-          06:28 UTC
-        </p>
-
-        <div class="bz-countdown" role="timer" aria-label="Time remaining until project expiration">
-
-          <div class="bz-countdown-unit">
-            <span id="bz-days">----</span>
-            <small>DAYS</small>
-          </div>
-
-          <div class="bz-countdown-unit">
-            <span id="bz-hours">--</span>
-            <small>HOURS</small>
-          </div>
-
-          <div class="bz-countdown-unit">
-            <span id="bz-minutes">--</span>
-            <small>MINUTES</small>
-          </div>
-
-          <div class="bz-countdown-unit">
-            <span id="bz-seconds">--</span>
-            <small>SECONDS</small>
-          </div>
-
-        </div>
-
-        <p id="bz-exp-statement" class="bz-exp-statement">
-          Not everything is intended to last forever.
-        </p>
-
-        <p id="bz-project-status" class="bz-project-status" role="status">
-          PROJECT STATUS / ACTIVE
-        </p>
-
-      </div>
-
-    </section>
-
-    <script>
-      (function () {
-
-        const hero = document.getElementById('hero');
-
-        const expiry = Date.parse('2030-06-01T06:28:00Z');
-
-        const elements = {
-          days: document.getElementById('bz-days'),
-          hours: document.getElementById('bz-hours'),
-          minutes: document.getElementById('bz-minutes'),
-          seconds: document.getElementById('bz-seconds'),
-          statement: document.getElementById('bz-exp-statement'),
-          status: document.getElementById('bz-project-status')
-        };
-
-        const pad = (value, length = 2) =>
-          String(value).padStart(length, '0');
-
-        let timer;
-
-        function updateCountdown() {
-
-          const remaining = Math.max(0, expiry - Date.now());
-          const totalSeconds = Math.ceil(remaining / 1000);
-
-          elements.days.textContent =
-            pad(Math.floor(totalSeconds / 86400), 4);
-
-          elements.hours.textContent =
-            pad(Math.floor(totalSeconds / 3600) % 24);
-
-          elements.minutes.textContent =
-            pad(Math.floor(totalSeconds / 60) % 60);
-
-          elements.seconds.textContent =
-            pad(totalSeconds % 60);
-
-          if (remaining === 0) {
-
-            clearInterval(timer);
-
-            hero.classList.add('bz-expired');
-
-            elements.status.textContent =
-              'PROJECT STATUS / COMPLETE';
-
-            elements.statement.textContent =
-              'What remains is an archive.';
-
-          }
-        }
-
-        timer = setInterval(updateCountdown, 1000);
-
-        updateCountdown();
-
-      })();
-    </script>
-
-    <!-- ===== /BROOKLYNZHEN EXPIRATION HERO ===== -->
-
-    <!-- Hero Section - hidden: Vinyl Release -->
-    <section id="vinyl-release" class="vinyl-section" style="display: none;">
-      <!-- <div class="section-header">
-            </div> -->
-      <div class="vinyl-container">
-        <div class="vinyl-image">
-          <img src="001_cover_brooklynzhen_2026.png" alt="Brooklynzhen 001 — Vinyl Only 6 Track Album">
-        </div>
-        <div class="vinyl-text">
-          <h3>BROOKLYNZHEN 001</h3>
-          <p>Vinyl Only 6 Track Album — available to order via SoundCloud / ElasticStage.</p>
-          <div class="vinyl-cta">
-            <a href="https://elasticstage.com/soundcloud/releases/brooklynzhen-001-album" target="_blank" rel="noopener"
-              class="btn">Order the Vinyl</a>
-          </div>
-          <p class="vinyl-note">Prefer digital? Email <a href="mailto:info@brooklynzhen.com">info@brooklynzhen.com</a>
-            for a private link to download the album.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Fragility Featured Film -->
-    <section id="fragility" class="fragility-section">
-      <div class="fragility-container">
-
-        <div class="fragility-image">
-          <a href="fragility.html">
-            <img src="https://i.ytimg.com/vi/2AIMjAykS5U/maxresdefault.jpg" alt="Fragility — A film by Brooklynzhen"
-              loading="lazy">
-            <span class="fragility-play">
-              <i class="fas fa-play"></i>
-            </span>
-          </a>
-        </div>
-
-        <div class="fragility-text">
-
-          <span class="fragility-label">
-            AUDIOVISUAL PROJECT / 2026
-          </span>
-
-          <h2>FRAGILITY</h2>
-
-          <p>
-            A reflection on what we stand to lose.
-          </p>
-
-          <p>
-            An original electronic composition and
-            experimental environmental film exploring
-            the relationship between humanity,
-            wildlife and the natural world.
-          </p>
-
-          <p class="fragility-credit">
-            Original music &amp; visual direction by Brooklynzhen.
-            <br>08:31 / 2026
-          </p>
-
-          <div class="fragility-cta">
-            <a href="fragility.html" class="btn">
-              Explore the Film
-              <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="fragility-links">
-            <a href="https://www.youtube.com/watch?v=2AIMjAykS5U" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-youtube"></i>
-              Watch on YouTube
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Music Section -->
-    <section id="music" class="music-section">
-      <div class="section-header">
-
-        <p class="bz-music-label">
-            BROOKLYNZHEN / AUDIO
-        </p>
-
-        <h2>MUSIC</h2>
-
-    </div>
-      <div class="music-container">
-        <div class="music-player">
-          <iframe src=https://audius.co/embed/track/brooklynzhen/the-mathematics-of-sleep-live-2026?flavor=card
-            width="100%" height="480" allow="encrypted-media" style="border: none;"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe src=https://audius.co/embed/track/brooklynzhen/phantom-circuit-86-live-2026?flavor=card width="100%"
-            height="480" allow="encrypted-media" style="border: none;"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/album/2oQKN2YfamAkgId53Hvyi6?utm_source=generator&si=d6276a9adecb491e"
-            width="100%" height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/7o1mZDCxk5ObSpCdYsmqn0?utm_source=generator&si=4d7b661b871d4da8"
-            width="100%" height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/album/5xv6od6lWTOhjFOQ6BSgUH?utm_source=generator" width="100%"
-            height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/4JQsoFzEtE6Okg1qm1qDR8?utm_source=generator" width="100%"
-            height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/6b6CWPkNXAg0eiUE4IPpYS?utm_source=generator&si=03bfaa2ed5dd4340"
-            width="100%" height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-image">
-          <!-- <img src="background_synth_001.png" alt="Music artwork"> -->
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/playlist/75Xbrhcd0L3qx0L6WNYpFE?utm_source=generator" width="100%"
-            height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe data-testid="embed-iframe" style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/2nOBsms30SKErEC8VVNHYV?utm_source=generator&si=3c23790c9c344a3c"
-            width="100%" height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="music-player">
-          <iframe style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/7hmHJVoCcsrc3xflvuvUuK?utm_source=generator" width="100%"
-            height="352" frameBorder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== THE PROJECT ===== -->
-
-    <style>
-      #bio.bz-project-section {
+    #bio.bz-project-section {
         display: block;
         height: auto;
         min-height: 0;
@@ -757,7 +432,519 @@
           font-size: 1rem;
         }
       }
-    </style>
+
+    /* Navigation repair: scoped overrides for the existing header. */
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--bz-header-height, 76px) + 12px);
+    }
+
+    #site-header {
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: fixed;
+      inset: 0 0 auto;
+      width: 100%;
+      z-index: 1000;
+      background: #090909;
+    }
+
+    #site-header .logo {
+      flex: 0 0 auto;
+      min-width: 0;
+    }
+
+    #site-header #site-nav {
+      display: block;
+      position: static;
+      width: auto;
+      height: auto;
+      max-height: none;
+      visibility: visible;
+      opacity: 1;
+      transform: none;
+      pointer-events: auto;
+      background: transparent;
+      overflow: visible;
+    }
+
+    #site-header #site-nav ul {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: clamp(12px, 2vw, 26px);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #site-header #site-nav li {
+      margin: 0;
+    }
+
+    #site-header .logo a,
+    #site-header #site-nav a {
+      color: #eee;
+      text-decoration: none;
+    }
+
+    #site-header #site-nav a:hover,
+    #site-header #site-nav a:focus-visible {
+      color: #e99708;
+    }
+
+    #site-header #site-nav a {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    #site-header .menu-toggle {
+      display: none;
+      appearance: none;
+      position: relative;
+      inset: auto;
+      background: transparent;
+      border: 0;
+      padding: 8px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    #site-header a:focus-visible,
+    #site-header button:focus-visible {
+      outline: 2px solid #e99708;
+      outline-offset: 4px;
+    }
+
+    #contact .social-links > a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      min-height: 40px;
+    }
+
+    #contact .social-links svg {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    #music .music-container > .music-player {
+      min-width: 0;
+    }
+
+    #music iframe {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+    }
+
+    @media (max-width: 960px) {
+      #site-header {
+        flex-wrap: wrap;
+      }
+
+      #site-header .logo a {
+        font-size: clamp(0.9rem, 3.8vw, 1.3rem);
+      }
+
+      /* With no script, the navigation remains accessible. */
+      html:not(.bz-nav-ready) #site-header { position: static; }
+
+      #site-header #site-nav {
+        flex: 1 0 100%;
+        width: 100%;
+      }
+
+      #site-header #site-nav ul {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+      }
+
+      #site-header #site-nav a {
+        display: flex;
+        padding: 12px 0;
+      }
+
+      html.bz-nav-ready #site-header {
+        flex-wrap: nowrap;
+      }
+
+      html.bz-nav-ready #site-header .menu-toggle {
+        display: flex;
+        width: 44px;
+        height: 44px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+      }
+
+      #site-header .menu-toggle span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        margin: 0;
+        background: #eee;
+        border-radius: 1px;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+      }
+
+      #site-header .menu-toggle.active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      #site-header .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+      }
+
+      #site-header .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+
+      html.bz-nav-ready #site-header #site-nav {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 24px 18px;
+        background: #090909;
+        border-bottom: 1px solid #242424;
+        max-height: calc(100vh - var(--bz-header-height, 76px));
+        overflow-y: auto;
+      }
+
+      html.bz-nav-ready #site-header #site-nav.active {
+        display: block;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      #site-header .menu-toggle span { transition: none; }
+    }
+
+    #hero .bz-exp-statement[hidden] { display: none; }
+  </style>
+</head>
+
+<body>
+  <header id="site-header">
+    <div class="logo">
+      <a href="#hero" aria-label="Brooklynzhen, back to top">BROOKLYNZHEN</a>
+    </div>
+    <button class="menu-toggle" id="site-menu-toggle" type="button" aria-label="Open navigation menu"
+      aria-controls="site-nav" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <!-- <li><a href="#countdown">UPCOMING</a></li> -->
+        <li style="display: none;">
+          <a href="#vinyl-release">
+            <i class="fas fa-record-vinyl" aria-hidden="true"></i>VINYL
+          </a>
+        </li>
+        <li>
+          <a href="https://brooklynzhen.bandcamp.com" target="_blank" aria-label="Bandcamp" rel="noopener noreferrer">
+            <i class="fab fa-bandcamp" aria-hidden="true"></i>Bandcamp
+          </a>
+        </li>
+        <li>
+          <a href="fragility.html">FRAGILITY</a>
+        </li>
+        <li><a href="#music">MUSIC</a></li>
+        <li><a href="#bio">THE PROJECT</a></li>
+        <li style="display: none;"><a href="#otp">OCTATRACK 2 GUIDE</a></li>
+        <li><a href="#contact">ELSEWHERE</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- ===== BROOKLYNZHEN EXPIRATION HERO ===== -->
+
+    <section id="hero" class="bz-expiration-hero" aria-labelledby="bz-title">
+
+      <div class="bz-expiration">
+
+        <div class="bz-eclipse" aria-hidden="true"></div>
+
+        <h1 id="bz-title" class="bz-title">
+          BROOKLYNZHEN
+        </h1>
+
+        <p class="bz-exp-label">
+          A FINITE PROJECT
+        </p>
+
+        <p class="bz-date-label">
+          EXPIRATION DATE
+        </p>
+
+        <h2 class="bz-exp-date">
+          <time datetime="2030-06-01T06:28:00Z">
+            01.06.2030
+          </time>
+        </h2>
+
+        <p class="bz-exp-time">
+          06:28 UTC
+        </p>
+
+        <div class="bz-countdown" role="timer" aria-label="Time remaining until project expiration">
+
+          <div class="bz-countdown-unit">
+            <span id="bz-days">----</span>
+            <small>DAYS</small>
+          </div>
+
+          <div class="bz-countdown-unit">
+            <span id="bz-hours">--</span>
+            <small>HOURS</small>
+          </div>
+
+          <div class="bz-countdown-unit">
+            <span id="bz-minutes">--</span>
+            <small>MINUTES</small>
+          </div>
+
+          <div class="bz-countdown-unit">
+            <span id="bz-seconds">--</span>
+            <small>SECONDS</small>
+          </div>
+
+        </div>
+
+        <p id="bz-exp-statement" class="bz-exp-statement" hidden>
+        </p>
+
+        <p id="bz-project-status" class="bz-project-status" role="status">
+          PROJECT STATUS / ACTIVE
+        </p>
+
+      </div>
+
+    </section>
+
+    <script>
+      (function () {
+
+        const hero = document.getElementById('hero');
+
+        const expiry = Date.parse('2030-06-01T06:28:00Z');
+
+        const elements = {
+          days: document.getElementById('bz-days'),
+          hours: document.getElementById('bz-hours'),
+          minutes: document.getElementById('bz-minutes'),
+          seconds: document.getElementById('bz-seconds'),
+          statement: document.getElementById('bz-exp-statement'),
+          status: document.getElementById('bz-project-status')
+        };
+
+        const pad = (value, length = 2) =>
+          String(value).padStart(length, '0');
+
+        let timer;
+
+        function updateCountdown() {
+
+          const remaining = Math.max(0, expiry - Date.now());
+          const totalSeconds = Math.ceil(remaining / 1000);
+
+          elements.days.textContent =
+            pad(Math.floor(totalSeconds / 86400), 4);
+
+          elements.hours.textContent =
+            pad(Math.floor(totalSeconds / 3600) % 24);
+
+          elements.minutes.textContent =
+            pad(Math.floor(totalSeconds / 60) % 60);
+
+          elements.seconds.textContent =
+            pad(totalSeconds % 60);
+
+          if (remaining === 0) {
+
+            clearInterval(timer);
+
+            hero.classList.add('bz-expired');
+
+            elements.status.textContent =
+              'PROJECT STATUS / COMPLETE';
+
+            elements.statement.textContent =
+              'What remains is an archive.';
+            elements.statement.hidden = false;
+
+          }
+        }
+
+        timer = setInterval(updateCountdown, 1000);
+
+        updateCountdown();
+
+      })();
+    </script>
+
+    <!-- ===== /BROOKLYNZHEN EXPIRATION HERO ===== -->
+
+    <!-- Hero Section - hidden: Vinyl Release -->
+    <section id="vinyl-release" class="vinyl-section" style="display: none;">
+      <!-- <div class="section-header">
+            </div> -->
+      <div class="vinyl-container">
+        <div class="vinyl-image">
+          <img src="001_cover_brooklynzhen_2026.png" alt="Brooklynzhen 001 — Vinyl Only 6 Track Album">
+        </div>
+        <div class="vinyl-text">
+          <h3>BROOKLYNZHEN 001</h3>
+          <p>Vinyl Only 6 Track Album — available to order via SoundCloud / ElasticStage.</p>
+          <div class="vinyl-cta">
+            <a href="https://elasticstage.com/soundcloud/releases/brooklynzhen-001-album" target="_blank" rel="noopener noreferrer"
+              class="btn">Order the Vinyl</a>
+          </div>
+          <p class="vinyl-note">Prefer digital? Email <a href="mailto:info@brooklynzhen.com">info@brooklynzhen.com</a>
+            for a private link to download the album.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Fragility Featured Film -->
+    <section id="fragility" class="fragility-section">
+      <div class="fragility-container">
+
+        <div class="fragility-image">
+          <a href="fragility.html" aria-label="Explore the Fragility film">
+            <img src="https://i.ytimg.com/vi/2AIMjAykS5U/maxresdefault.jpg" alt="Fragility — A film by Brooklynzhen"
+              loading="lazy">
+            <span class="fragility-play">
+              <i class="fas fa-play" aria-hidden="true"></i>
+            </span>
+          </a>
+        </div>
+
+        <div class="fragility-text">
+
+          <span class="fragility-label">
+            AUDIOVISUAL PROJECT / 2026
+          </span>
+
+          <h2>FRAGILITY</h2>
+
+          <p>
+            A reflection on what we stand to lose.
+          </p>
+
+          <p>
+            An original electronic composition and
+            experimental environmental film exploring
+            the relationship between humanity,
+            wildlife and the natural world.
+          </p>
+
+          <p class="fragility-credit">
+            Original music &amp; visual direction by Brooklynzhen.
+            <br>08:31 / 2026
+          </p>
+
+          <div class="fragility-cta">
+            <a href="fragility.html" class="btn">
+              Explore the Film
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="fragility-links">
+            <a href="https://www.youtube.com/watch?v=2AIMjAykS5U" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+              Watch on YouTube
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Music Section -->
+    <section id="music" class="music-section">
+      <div class="section-header">
+
+        <p class="bz-music-label">BROOKLYNZHEN / AUDIO</p>
+        <h2>MUSIC</h2>
+      </div>
+      <div class="music-container">
+        <div class="music-player">
+          <iframe title="The Mathematics of Sleep (Live 2026) — Audius" src="https://audius.co/embed/track/brooklynzhen/the-mathematics-of-sleep-live-2026?flavor=card"
+            width="100%" height="480" allow="encrypted-media" style="border: 0;" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Phantom Circuit 86 (Live 2026) — Audius" src="https://audius.co/embed/track/brooklynzhen/phantom-circuit-86-live-2026?flavor=card" width="100%"
+            height="480" allow="encrypted-media" style="border: 0;" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify album player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/album/2oQKN2YfamAkgId53Hvyi6?utm_source=generator&amp;si=d6276a9adecb491e"
+            width="100%" height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify track player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/track/7o1mZDCxk5ObSpCdYsmqn0?utm_source=generator&amp;si=4d7b661b871d4da8"
+            width="100%" height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify album player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/album/5xv6od6lWTOhjFOQ6BSgUH?utm_source=generator" width="100%"
+            height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify track player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/track/4JQsoFzEtE6Okg1qm1qDR8?utm_source=generator" width="100%"
+            height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify track player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/track/6b6CWPkNXAg0eiUE4IPpYS?utm_source=generator&amp;si=03bfaa2ed5dd4340"
+            width="100%" height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify playlist player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/playlist/75Xbrhcd0L3qx0L6WNYpFE?utm_source=generator" width="100%"
+            height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify track player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/track/2nOBsms30SKErEC8VVNHYV?utm_source=generator&amp;si=3c23790c9c344a3c"
+            width="100%" height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="music-player">
+          <iframe title="Spotify track player" style="border: 0; border-radius: 12px;"
+            src="https://open.spotify.com/embed/track/7hmHJVoCcsrc3xflvuvUuK?utm_source=generator" width="100%"
+            height="352" allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THE PROJECT ===== -->
 
     <section id="bio" class="bz-project-section" aria-labelledby="bz-project-title">
 
@@ -835,7 +1022,7 @@
             reference I made.</p>
           <div class="otp-cta">
             <a class="otp-buy" href="https://electronicaplaybooks.gumroad.com/l/octatrack-mk2-playbook" target="_blank"
-              rel="noopener">Get the Playbook →</a>
+              rel="noopener noreferrer">Get the Playbook →</a>
             <span class="otp-micro">Instant PDF · 15 pages</span>
           </div>
         </div>
@@ -868,37 +1055,37 @@
 
       <div class="contact-container">
         <div class="contact-info">
-          <div class="socials">
-            <a href="https://bsky.app/profile/brooklynzhen-music.bsky.social" target="_blank">
+          <div class="socials social-links">
+            <a href="https://bsky.app/profile/brooklynzhen-music.bsky.social" target="_blank" aria-label="Bluesky" rel="noopener noreferrer">
               <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bluesky"
                 viewBox="0 0 16 16">
                 <path
                   d="M3.468 1.948C5.303 3.325 7.276 6.118 8 7.616c.725-1.498 2.698-4.29 4.532-5.668C13.855.955 16 .186 16 2.632c0 .489-.28 4.105-.444 4.692-.572 2.04-2.653 2.561-4.504 2.246 3.236.551 4.06 2.375 2.281 4.2-3.376 3.464-4.852-.87-5.23-1.98-.07-.204-.103-.3-.103-.218 0-.081-.033.014-.102.218-.379 1.11-1.855 5.444-5.231 1.98-1.778-1.825-.955-3.65 2.28-4.2-1.85.315-3.932-.205-4.503-2.246C.28 6.737 0 3.12 0 2.632 0 .186 2.145.955 3.468 1.948" />
               </svg>
             </a>
-            <a href="https://brooklynzhen.bandcamp.com" target="_blank" aria-label="Bandcamp">
-              <i class="fab fa-bandcamp"></i>
+            <a href="https://brooklynzhen.bandcamp.com" target="_blank" aria-label="Bandcamp" rel="noopener noreferrer">
+              <i class="fab fa-bandcamp" aria-hidden="true"></i>
             </a>
-            <a href="https://www.instagram.com/brooklynzhen_music/" target="_blank" aria-label="Instagram">
-              <i class="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/brooklynzhen_music/" target="_blank" aria-label="Instagram" rel="noopener noreferrer">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
             </a>
-            <a href="https://soundcloud.com/brooklynzhen" target="_blank" aria-label="SoundCloud">
-              <i class="fab fa-soundcloud"></i>
+            <a href="https://soundcloud.com/brooklynzhen" target="_blank" aria-label="SoundCloud" rel="noopener noreferrer">
+              <i class="fab fa-soundcloud" aria-hidden="true"></i>
             </a>
-            <a href="https://substack.com/@brooklynzhen" target="_blank">
+            <a href="https://substack.com/@brooklynzhen" target="_blank" aria-label="Substack" rel="noopener noreferrer">
               <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-substack"
                 viewBox="0 0 16 16">
                 <path d="M15 3.604H1v1.891h14v-1.89ZM1 7.208V16l7-3.926L15 16V7.208zM15 0H1v1.89h14z" />
               </svg>
             </a>
-            <a href="https://tiktok.com/@brooklynzhen" target="_blank" aria-label="TikTok">
-              <i class="fab fa-tiktok"></i>
+            <a href="https://tiktok.com/@brooklynzhen" target="_blank" aria-label="TikTok" rel="noopener noreferrer">
+              <i class="fab fa-tiktok" aria-hidden="true"></i>
             </a>
-            <a href="https://youtube.com/@Brooklynzhen" target="_blank" aria-label="YouTube">
-              <i class="fab fa-youtube"></i>
+            <a href="https://youtube.com/@Brooklynzhen" target="_blank" aria-label="YouTube" rel="noopener noreferrer">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
             </a>
             <a href="mailto:allangmccafferty@icloud.com" aria-label="Email">
-              <i class="fas fa-envelope"></i>
+              <i class="fas fa-envelope" aria-hidden="true"></i>
             </a>
           </div>
         </div>
@@ -912,54 +1099,77 @@
     </div>
   </footer>
   <script>
-    // Toggle mobile menu
-    $(document).ready(function () {
-      $('.menu-toggle').click(function () {
-        $('nav').toggleClass('active');
-        $(this).toggleClass('active');
+    (function () {
+      const header = document.getElementById('site-header');
+      const menu = document.getElementById('site-nav');
+      const toggle = document.getElementById('site-menu-toggle');
+      const mobile = window.matchMedia('(max-width: 960px)');
+
+      function setMenu(open) {
+        menu.classList.toggle('active', open);
+        toggle.classList.toggle('active', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+      }
+
+      function updateHeaderOffset() {
+        document.documentElement.style.setProperty('--bz-header-height',
+          Math.ceil(header.getBoundingClientRect().height) + 'px');
+      }
+
+      toggle.addEventListener('click', function () {
+        setMenu(toggle.getAttribute('aria-expanded') !== 'true');
       });
-      // Close menu when clicking a link
-      $('nav a').click(function () {
-        $('nav').removeClass('active');
-        $('.menu-toggle').removeClass('active');
+
+      menu.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setMenu(false);
       });
-      // Smooth scrolling for anchor links
-      $('a[href^="#"]').on('click', function (e) {
-        e.preventDefault();
-        var target = $(this.hash);
-        if (target.length) {
-          $('html, body').animate({
-            scrollTop: target.offset().top - 70
-          }, 800);
+
+      header.querySelector('.logo a').addEventListener('click', function () {
+        setMenu(false);
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          toggle.focus();
         }
       });
-      // Form submission
-      $('#contactForm').submit(function (e) {
-        $('#thanksMessage').fadeIn();
-        setTimeout(function () {
-          $('#thanksMessage').fadeOut();
-        }, 3000);
-      });
-      // Clock function
-      function getTime() {
-        var date = new Date();
-        var hours = date.getHours();
-        var minutes = date.getMinutes();
-        var seconds = date.getSeconds();
-        var newformat = hours >= 12 ? "pm" : "am";
-        hours = hours % 12;
-        hours = hours ? hours : 12;
-        minutes = minutes < 10 ? "0" + minutes : minutes;
-        seconds = seconds < 10 ? "0" + seconds : seconds;
-        document.getElementById("time").innerHTML =
-          hours + ":" + minutes + ":" + seconds + " " + newformat;
-      }
-      getTime();
-      window.setInterval(function () {
-        getTime();
-      }, 1000);
 
-    });
+      document.addEventListener('click', function (event) {
+        if (!header.contains(event.target) && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+        }
+      });
+
+      function onViewportChange() {
+        if (!mobile.matches) setMenu(false);
+        updateHeaderOffset();
+      }
+
+      if (mobile.addEventListener) mobile.addEventListener('change', onViewportChange);
+      else mobile.addListener(onViewportChange);
+      window.addEventListener('resize', updateHeaderOffset);
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(updateHeaderOffset).observe(header);
+      }
+
+      document.documentElement.classList.add('bz-nav-ready');
+      setMenu(false);
+      updateHeaderOffset();
+      // Native anchors retain the hash and browser history, and external links work normally.
+
+      const clock = document.getElementById('time');
+      if (clock) {
+        function updateClock() {
+          clock.textContent = new Date().toLocaleTimeString('en-GB', {
+            hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true
+          });
+        }
+        updateClock();
+        window.setInterval(updateClock, 1000);
+      }
+    })();
   </script>
   <!-- ===== OTP JS =============== -->
   <script>
