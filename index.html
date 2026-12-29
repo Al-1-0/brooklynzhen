@@ -1716,6 +1716,39 @@ footer {
     }
 
     #hero .bz-exp-statement[hidden] { display: none; }
+
+    #bookings {
+        scroll-margin-top: 90px;
+    }
+
+    .bz-booking-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .bz-booking-cta {
+        display: inline-block;
+        padding: 12px 20px;
+        border: 1px solid #e99708;
+        color: #e99708;
+        font-family: "Space Mono", monospace;
+        font-size: 12px;
+        letter-spacing: 1px;
+        text-decoration: none;
+        transition: background .2s, color .2s;
+    }
+
+    .bz-booking-cta:hover,
+    .bz-booking-cta:focus-visible {
+        background: #e99708;
+        color: #090909;
+    }
+
+    #hero .bz-booking-cta {
+        margin-top: 25px;
+    }
   </style>
 </head>
 
@@ -1815,6 +1848,10 @@ footer {
           PROJECT STATUS / ACTIVE
         </p>
 
+        <a href="#bookings" class="bz-booking-cta">
+            LIVE BOOKINGS / 2027
+        </a>
+
       </div>
 
     </section>
@@ -1882,27 +1919,47 @@ footer {
 
     <!-- ===== /BROOKLYNZHEN EXPIRATION HERO ===== -->
 
-    <!-- Hero Section - hidden: Vinyl Release -->
-    <section id="vinyl-release" class="vinyl-section" style="display: none;">
-      <!-- <div class="section-header">
-            </div> -->
-      <div class="vinyl-container">
-        <div class="vinyl-image">
-          <img src="001_cover_brooklynzhen_2026.png" alt="Brooklynzhen 001 — Vinyl Only 6 Track Album">
-        </div>
-        <div class="vinyl-text">
-          <h3>BROOKLYNZHEN 001</h3>
-          <p>Vinyl Only 6 Track Album — available to order via SoundCloud / ElasticStage.</p>
-          <div class="vinyl-cta">
-            <a href="https://elasticstage.com/soundcloud/releases/brooklynzhen-001-album" target="_blank" rel="noopener noreferrer"
-              class="btn">Order the Vinyl</a>
-          </div>
-          <p class="vinyl-note">Prefer digital? Email <a href="mailto:info@brooklynzhen.com">info@brooklynzhen.com</a>
-            for a private link to download the album.</p>
-        </div>
-      </div>
-    </section>
+    <!-- ===== /BROOKLYNZHEN BOOOOOKINGS -->
+    <section id="bookings" class="bz-project-section" aria-labelledby="bz-bookings-title">
 
+        <div class="bz-project-container">
+
+            <p class="bz-project-label">BROOKLYNZHEN / LIVE</p>
+
+            <h2 id="bz-bookings-title" class="bz-project-title">
+                LIVE BOOKINGS
+            </h2>
+
+            <div class="bz-project-line" aria-hidden="true"></div>
+
+            <div class="bz-project-copy">
+                <p>
+                    Glasgow-based electronic musician performing
+                    original material through hardware synthesis,
+                    sampling and live improvisation.
+                </p>
+
+                <p>
+                    Available for electronic music events, festivals
+                    and support slots throughout Scotland and beyond.
+                </p>
+            </div>
+
+            <div class="bz-booking-actions">
+                <a class="bz-booking-cta"
+                  href="mailto:info@brooklynzhen.com?subject=Live%20Booking%20Enquiry">
+                    BOOKING ENQUIRIES
+                </a>
+
+                <a class="bz-booking-cta"
+                  href="/assets/pdf/Brooklynzhen_Technical_Rider.pdf"
+                  download>
+                    TECHNICAL RIDER (PDF)
+                </a>
+            </div>
+
+        </div>
+    </section>
 
     <!-- Fragility Featured Film -->
     <section id="fragility" class="fragility-section">
